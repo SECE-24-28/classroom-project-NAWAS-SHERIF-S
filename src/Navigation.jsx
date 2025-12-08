@@ -18,6 +18,8 @@ const Navigation = () => {
     { name: "Props Practice 2", path: "/props-practice-2" },
     { name: "Use State", path: "/use-state" },
     { name: "Use State Form", path: "/use-state-form" },
+    { name: "Addition Operation", path: "/addition-operation" },
+    { name: "Welcome", path: "/welcome" },
   ];
 
   return (

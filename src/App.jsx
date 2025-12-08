@@ -14,6 +14,8 @@ import PropsPractice from "./props-practice/props-practice";
 import PropsPractice2 from "./props-practice-2/props-practice-2";
 import UseStateComponent from "./usestate-1st/use-state-component";
 import UseStateFormComponent from "./use-state-form/use-state-form-component";
+import AdditionOperation from "./addition-operation-in-state/addition-operation";
+import WelcomeComponent from "./welcome/welcome-component";
 import FourOFourComponent from "./404-component/404-component";
 
 function App() {
@@ -34,6 +36,8 @@ function App() {
         <Route path="/props-practice-2" element={<PropsPractice2 />} /> */}
         <Route path="/use-state" element={<UseStateComponent />} />
         <Route path="/use-state-form" element={<UseStateFormComponent />} />
+        <Route path="/addition-operation" element={<AdditionOperation />} />
+        <Route path="/welcome" element={<WelcomeComponent />} />
         <Route path="*" element={<FourOFourComponent />} />
       </Routes>
     </div>
