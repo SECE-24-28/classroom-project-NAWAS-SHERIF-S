@@ -9,26 +9,52 @@ const TrustedbyComponent = () => {
       <h1>Trusted By</h1>
       <div className="parent">
         <div className="child">
-          <FontAwesomeIcon icon={faBuildingColumns} />
-
-          <span className="numbers">100+</span>
-          <br></br>
-          <span className="details">Colleges</span>
+          <div className="circular__parent">
+            <div className="circle">
+              <FontAwesomeIcon icon={faBuildingColumns} fontSize="30px" />
+            </div>
+          </div>
+          <div className="box__content">
+            <span className="numbers">100+</span>
+            <span className="details">Colleges</span>
+            <div className="box__color"></div>
+          </div>
         </div>
         <div className="child">
-          <span className="numbers">150</span>
-          <br></br>
-          <span className="details">Professional Trainers</span>
+          <div className="circular__parent">
+            <div className="circle">
+              <FontAwesomeIcon icon={faBuildingColumns} fontSize="30px" />
+            </div>
+          </div>
+          <div className="box__content">
+            <span className="numbers">150</span>
+            <span className="details">Professional Trainers</span>
+            <div className="box__color"></div>
+          </div>
         </div>
         <div className="child">
-          <span className="numbers">1000+</span>
-          <br></br>
-          <span>Study Materials</span>
+          <div className="circular__parent">
+            <div className="circle">
+              <FontAwesomeIcon icon={faBuildingColumns} fontSize="30px" />
+            </div>
+          </div>
+          <div className="box__content">
+            <span className="numbers">1000+</span>
+            <span className="details">Study Materials</span>
+            <div className="box__color"></div>
+          </div>
         </div>
         <div className="child">
-          <span className="numbers"> 100000+</span>
-          <br></br>
-          <span className="details">Students</span>
+          <div className="circular__parent">
+            <div className="circle">
+              <FontAwesomeIcon icon={faBuildingColumns} fontSize="30px" />
+            </div>
+          </div>
+          <div className="box__content">
+            <span className="numbers">100000+</span>
+            <span className="details">Students</span>
+            <div className="box__color"></div>
+          </div>
         </div>
       </div>
     </TrustedByStyle>
