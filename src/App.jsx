@@ -23,7 +23,7 @@ function App() {
     <div>
       <Routes>
         <Route path="/" element={<Navigation />} />
-        {/* <Route path="/hello-world" element={<HelloWorldComponent />} />
+        <Route path="/hello-world" element={<HelloWorldComponent />} />
         <Route path="/flex-box" element={<FlexBoxComponent />} />
         <Route path="/flex-wrap" element={<FlexWrapComponent />} />
         <Route path="/leaders-tomorrow" element={<LeadersTomorrowComponent />} />
@@ -33,7 +33,7 @@ function App() {
         <Route path="/trusted-by" element={<TrustedbyComponent />} />
         <Route path="/our-promises" element={<OurPromisesComponent />} />
         <Route path="/props-practice" element={<PropsPractice />} />
-        <Route path="/props-practice-2" element={<PropsPractice2 />} /> */}
+        <Route path="/props-practice-2" element={<PropsPractice2 />} /> 
         <Route path="/use-state" element={<UseStateComponent />} />
         <Route path="/use-state-form" element={<UseStateFormComponent />} />
         <Route path="/addition-operation" element={<AdditionOperation />} />
