@@ -79,19 +79,13 @@ const ShoppingCart = () => {
   const [cart, setCart] = useState([]);
 
   // Add to cart
-  const addToCart = (product) => {
-    
-  };
+  const addToCart = (product) => {};
 
   // Remove from cart
-  const removeFromCart = (productId) => {
-
-  };
+  const removeFromCart = (productId) => {};
 
   // Calculate total
-  const getTotal = () => {
-
-  };
+  const getTotal = () => {};
 
   return (
     <Container>
