@@ -16,7 +16,10 @@ import UseStateComponent from "./usestate-1st/use-state-component";
 import UseStateFormComponent from "./use-state-form/use-state-form-component";
 import AdditionOperation from "./addition-operation-in-state/addition-operation";
 import WelcomeComponent from "./welcome/welcome-component";
+import ApiExampleComponent from "./api-example/api-example-component";
 import FourOFourComponent from "./404-component/404-component";
+import UseEffectComponent from "./use-effect-practise/use-effect-practise";
+import UseEffectPracticeTwo from "./use-effect-practise/use-effect-practise-2";
 
 function App() {
   return (
@@ -38,6 +41,9 @@ function App() {
         <Route path="/use-state-form" element={<UseStateFormComponent />} />
         <Route path="/addition-operation" element={<AdditionOperation />} />
         <Route path="/welcome" element={<WelcomeComponent />} />
+        <Route path="/api-example" element={<ApiExampleComponent />} />
+        <Route path="/use-effect-practise" element={<UseEffectComponent />} />
+        <Route path="/use-effect-practise2" element={<UseEffectPracticeTwo/>} />
         <Route path="*" element={<FourOFourComponent />} />
       </Routes>
     </div>

@@ -20,6 +20,7 @@ const Navigation = () => {
     { name: "Use State Form", path: "/use-state-form" },
     { name: "Addition Operation", path: "/addition-operation" },
     { name: "Welcome", path: "/welcome" },
+    { name: "API Example", path: "/api-example" },
   ];
 
   return (
