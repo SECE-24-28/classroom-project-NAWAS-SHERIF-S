@@ -25,12 +25,14 @@ const ProfileImage = styled.img`
   width: 140px;
   height: 140px;
   z-index: 25;
+  border: 4px solid white;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
 `;
 
 const ImageBackground = styled.div`
   width: 140px;
   height: 140px;
-  background-color: #8b5cf6;
+  background: linear-gradient(135deg, #a78bfa 0%, #8b5cf6 100%);
   border-radius: 9999px;
   position: absolute;
   top: -6px;
@@ -46,14 +48,17 @@ const NameContainer = styled.div`
 const Name = styled.p`
   letter-spacing: 0.05em;
   font-weight: 700;
-  font-size: 1.5rem;
+  font-size: 1.75rem;
   text-transform: capitalize;
+  color: #1f2937;
 `;
 
 const Job = styled.p`
-  color: #c4b5fd;
+  color: #8b5cf6;
   text-transform: uppercase;
   font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 1px;
 `;
 
 const QuoteIconContainer = styled.div`
@@ -61,12 +66,17 @@ const QuoteIconContainer = styled.div`
   margin-left: auto;
   margin-right: auto;
   margin-top: 1.25rem;
+  font-size: 1.25rem;
+  opacity: 0.7;
 `;
 
 const ReviewText = styled.div`
   text-align: center;
   margin-top: 1rem;
-  color: #64748b;
+  color: #475569;
+  font-size: 1.05rem;
+  line-height: 1.8;
+  font-weight: 400;
 `;
 
 const Card = (props) => {

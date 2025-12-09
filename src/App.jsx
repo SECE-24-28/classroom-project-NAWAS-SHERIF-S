@@ -7,10 +7,10 @@ const AppContainer = styled.div`
   display: flex;
   flex-direction: column;
   width: 100vw;
-  height: 100vh;
+  min-height: 100vh;
   justify-content: center;
   align-items: center;
-  background-color: #e5e7eb;
+  background: linear-gradient(135deg, #f3e7ff 0%, #e9d5ff 50%, #ddd6fe 100%);
 `;
 
 const ContentWrapper = styled.div`
@@ -18,17 +18,20 @@ const ContentWrapper = styled.div`
 `;
 
 const Title = styled.h1`
-  font-size: 2.25rem;
-  font-weight: 700;
+  font-size: 2.75rem;
+  font-weight: 800;
+  color: #1f2937;
+  letter-spacing: -0.5px;
 `;
 
 const Divider = styled.div`
-  background-color: #a78bfa;
-  height: 4px;
-  width: 20%;
-  margin-top: 0.25rem;
+  background: linear-gradient(90deg, #a78bfa 0%, #8b5cf6 100%);
+  height: 5px;
+  width: 120px;
+  margin-top: 0.5rem;
   margin-left: auto;
   margin-right: auto;
+  border-radius: 10px;
 `;
 
 const App = () => {
