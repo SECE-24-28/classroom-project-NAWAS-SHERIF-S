@@ -79,13 +79,36 @@ const ShoppingCart = () => {
   const [cart, setCart] = useState([]);
 
   // Add to cart
-  const addToCart = (product) => {};
+ const addToCart = (product) => {
+  setCart((prevCart) => {
+    // check if item already exists
+    const existingItem = prevCart.find((item) => item.id === product.id);
+
+    if (existingItem) {
+      // increase quantity
+      return prevCart.map((item) =>
+        item.id === product.id
+          ? { ...item, quantity: item.quantity + 1 }
+          : item
+      );
+    }
+
+    // add new product with quantity = 1
+    return [...prevCart, { ...product, quantity: 1 }];
+  });
+};
 
   // Remove from cart
-  const removeFromCart = (productId) => {};
+const removeFromCart = (productId) => {
+  setCart((prevCart) => prevCart.filter((item) => item.id !== productId));
+};
 
   // Calculate total
-  const getTotal = () => {};
+const getTotal = () => {
+  return cart.reduce((total, item) => {
+    return total + item.price * item.quantity;
+  }, 0);
+};
 
   return (
     <Container>
