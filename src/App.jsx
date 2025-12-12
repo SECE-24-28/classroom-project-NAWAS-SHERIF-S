@@ -20,6 +20,9 @@ import ApiExampleComponent from "./api-example/api-example-component";
 import FourOFourComponent from "./404-component/404-component";
 import UseEffectComponent from "./use-effect-practise/use-effect-practise";
 import UseEffectPracticeTwo from "./use-effect-practise/use-effect-practise-2";
+import SingupFormComponent from "./sign-up-form/sign-up-form-component";
+import SignupFormApiComponent from "./signup-form-api/signup-form-api-component";
+import AdminSignupFormComponent from "./admin-signup-form/admin-signup-form-component";
 
 function App() {
   return (
@@ -44,6 +47,9 @@ function App() {
         <Route path="/api-example" element={<ApiExampleComponent />} />
         <Route path="/use-effect-practise" element={<UseEffectComponent />} />
         <Route path="/use-effect-practise2" element={<UseEffectPracticeTwo/>} />
+        <Route path="/signup" element={<SingupFormComponent />} />
+        <Route path="/signup-api" element={<SignupFormApiComponent />} />
+        <Route path="/admin-signup" element={<AdminSignupFormComponent />} />
         <Route path="*" element={<FourOFourComponent />} />
       </Routes>
     </div>

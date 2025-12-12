@@ -18,6 +18,57 @@ import {
 export default function WelcomeComponent() {
   const [showPassword, setShowPassword] = useState(false);
   const [showConfirm, setShowConfirm] = useState(false);
+  const [formData, setFormData] = useState({
+    firstName: '',
+    lastName: '',
+    college: 'AGH B2C',
+    passoutYear: '2024',
+    department: 'CSE',
+    ugPg: 'UG',
+    email: '',
+    mobile: '',
+    password: '',
+    confirmPassword: ''
+  });
+
+  const validatePassword = (password) => {
+    const minLength = password.length >= 8;
+    const hasSpecial = /[!@#$%^&*(),.?":{}|<>]/.test(password);
+    const hasNumber = /\d/.test(password);
+    const hasLower = /[a-z]/.test(password);
+    const hasUpper = /[A-Z]/.test(password);
+    return minLength && hasSpecial && hasNumber && hasLower && hasUpper;
+  };
+
+  const handleSubmit = () => {
+    const { firstName, lastName, email, mobile, password, confirmPassword } = formData;
+    
+    // Check if all required fields are filled
+    if (!firstName || !lastName || !email || !mobile || !password || !confirmPassword) {
+      console.log('❌ Validation Failed: All fields are required');
+      return;
+    }
+
+    // Validate password criteria
+    if (!validatePassword(password)) {
+      console.log('❌ Validation Failed: Password does not meet criteria');
+      return;
+    }
+
+    // Check if passwords match
+    if (password !== confirmPassword) {
+      console.log('❌ Validation Failed: Passwords do not match');
+      return;
+    }
+
+    // If all validations pass
+    console.log('✅ Form Submitted Successfully!');
+    console.log('Form Data:', formData);
+  };
+
+  const handleInputChange = (field, value) => {
+    setFormData(prev => ({ ...prev, [field]: value }));
+  };
 
   return (
     <Container>
@@ -31,12 +82,20 @@ export default function WelcomeComponent() {
         <Row>
           <InputGroup>
             <Label>First Name</Label>
-            <Input placeholder="Enter first name" />
+            <Input 
+              placeholder="Enter first name" 
+              value={formData.firstName}
+              onChange={(e) => handleInputChange('firstName', e.target.value)}
+            />
           </InputGroup>
 
           <InputGroup>
             <Label>Last Name</Label>
-            <Input placeholder="Enter last name" />
+            <Input 
+              placeholder="Enter last name" 
+              value={formData.lastName}
+              onChange={(e) => handleInputChange('lastName', e.target.value)}
+            />
           </InputGroup>
         </Row>
 
@@ -78,7 +137,11 @@ export default function WelcomeComponent() {
         <Row>
           <InputGroup>
             <Label>Email</Label>
-            <Input placeholder="Enter email address" />
+            <Input 
+              placeholder="Enter email address" 
+              value={formData.email}
+              onChange={(e) => handleInputChange('email', e.target.value)}
+            />
           </InputGroup>
 
           <InputGroup>
@@ -87,7 +150,11 @@ export default function WelcomeComponent() {
               <Select style={{ width: "35%" }}>
                 <option>IND</option>
               </Select>
-              <Input placeholder="Enter Mobile number" />
+              <Input 
+                placeholder="Enter Mobile number" 
+                value={formData.mobile}
+                onChange={(e) => handleInputChange('mobile', e.target.value)}
+              />
             </div>
           </InputGroup>
         </Row>
@@ -100,6 +167,8 @@ export default function WelcomeComponent() {
               <Input
                 type={showPassword ? "text" : "password"}
                 placeholder="Enter the password"
+                value={formData.password}
+                onChange={(e) => handleInputChange('password', e.target.value)}
               />
               <ShowBtn onClick={() => setShowPassword(!showPassword)}>
                 {showPassword ? "Hide" : "Show"}
@@ -121,6 +190,8 @@ export default function WelcomeComponent() {
               <Input
                 type={showConfirm ? "text" : "password"}
                 placeholder="Enter the confirm password"
+                value={formData.confirmPassword}
+                onChange={(e) => handleInputChange('confirmPassword', e.target.value)}
               />
               <ShowBtn onClick={() => setShowConfirm(!showConfirm)}>
                 {showConfirm ? "Hide" : "Show"}
@@ -129,7 +200,7 @@ export default function WelcomeComponent() {
           </InputGroup>
         </Row>
 
-        <SubmitBtn>Submit</SubmitBtn>
+        <SubmitBtn onClick={handleSubmit}>Submit</SubmitBtn>
       </Form>
     </Container>
   );
